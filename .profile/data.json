@@ -1,5 +1,5 @@
 {
- "key": "ac876349",
+ "key": "a68276ca",
  "stars": 1,
  "contributions": 251,
  "repos": 2,
@@ -122,9 +122,13 @@
    {
     "c": 0,
     "day": 25,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 0,
+    "day": 26,
+    "today": true
+   }
   ]
  ],
  "streak": {
